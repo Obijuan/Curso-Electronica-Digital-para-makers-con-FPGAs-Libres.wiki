@@ -10,12 +10,18 @@ Las **FPGAs** son una tecnología muy potente, que nos permite implementar rápi
 
 Aunque se conocen desde hace más de 30 años, no han llegado a ser tan populares como los **sistemas digitales basados en microprocesadores** (como por ejemplo arduino). Sin embargo, desde marzo del 2015, ya disponemos de h**erramientas libres** para trabajar con las **FPGAs de Lattice** ([Proyecto icestorm](http://www.clifford.at/icestorm/)). Esto ha cambiado el escenario totalmente, **democratizando** esta tecnología. Ahora es mucho más fácil y accesible el proceso de síntesis en estas FPGAs, convirtiéndolas en "arduinos". Pero en vez de cargar software, lo que hacemos es **crear hardware**.
 
-El objetivo de este curso es diseñar sistemas digitales utilizando estas nuevas herramientas libres, y transmitir a los asistentes lo accesible que es ahora crear **nuestros propios diseños en la FPGA**
+El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nuevas **herramientas libres**, y transmitir a los asistentes lo accesible que es ahora crear **nuestros propios diseños en la FPGA**
 
 ## Formador
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
 * Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
 * Ingeniero Superior de telecomunicaciones por la Universidad Politécnica de Madrid (2001)
+* Director del deptartamento de innovación y Robótica en BQ (2013 - 2016)
+* Trabajador como Ingeniero de I+D en diferentes empresas (2012-2013)
+* Profesor visitante e investigador en el departamento de ingeniería de sistemas y automática de la Universidad   Carlos III de Madrid (2010 - 2012)
+* Profesor ayudante e investigador en departamento de Ingeniería Informática de la Universidad Autónoma de Madrid (2004-2009)
+* 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
+* Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres. 
 
 ## Estructura
 
