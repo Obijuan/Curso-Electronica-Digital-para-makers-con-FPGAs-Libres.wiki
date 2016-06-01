@@ -24,7 +24,13 @@ El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nu
 * Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres. 
 
 ## Material
-
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* Servos
+* Sensores IR
+* Pulsadores
+* Leds
+* Protoboards
+* Cables
 
 ## Estructura
 
