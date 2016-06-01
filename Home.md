@@ -73,7 +73,7 @@ El curso se divide en 8 bloques de 4h cada uno. En cada bloque se combina teorí
 ### Bloque 4A: Máquinas de estado (Autómatas) (4h)
 * Unidades de control
 
-### Bloque 4B: Arquitectura de Microprocesadores (4h)
+### Bloque 4B: Soft-procesors (4h)
 * Microbio
 * Simplez
 
