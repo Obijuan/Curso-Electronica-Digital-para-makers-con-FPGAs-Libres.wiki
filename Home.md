@@ -15,6 +15,11 @@ Aunque se conocen desde hace más de 30 años, no han llegado a ser tan populare
 El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nuevas **herramientas libres**, y transmitir a los asistentes lo accesible que es ahora crear **nuestros propios diseños en la FPGA**
 
 ## Formador
+
+[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/613px-Juan_gonzalez-16.png|width=400px]]
+
+![]()
+
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
 * Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
 * Ingeniero Superior de telecomunicaciones por la Universidad Politécnica de Madrid (2001)
