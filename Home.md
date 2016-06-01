@@ -8,9 +8,9 @@ Curso de 32h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 Las **FPGAs** son una tecnología muy potente, que nos permite implementar rápidamente cualquier **circuito digital avanzado**: microprocesadores, unidades de comunicaciones, controladores, periféricos, coprocesadores, filtros digitales...
 
-Aunque se conocen desde hace más de 30 años, no han llegado a ser tan populares como los sistemas digitales basados en microprocesadores (como por ejemplo arduino). Sin embargo, desde marzo del 2015, ya disponemos de herramientas libres para trabajar con las FPGAs de Lattice (Proyecto icestorm). Esto ha cambiado el escenario totalmente. Ahora es mucho más fácil y accesible el proceso de síntesis en estas FPGAs, convirtiéndolas en "arduinos". Pero en vez de cargar software, lo que hacemos es crear hardware.
+Aunque se conocen desde hace más de 30 años, no han llegado a ser tan populares como los **sistemas digitales basados en microprocesadores** (como por ejemplo arduino). Sin embargo, desde marzo del 2015, ya disponemos de h**erramientas libres** para trabajar con las **FPGAs de Lattice** ([Proyecto icestorm](http://www.clifford.at/icestorm/)). Esto ha cambiado el escenario totalmente, **democratizando** esta tecnología. Ahora es mucho más fácil y accesible el proceso de síntesis en estas FPGAs, convirtiéndolas en "arduinos". Pero en vez de cargar software, lo que hacemos es **crear hardware**.
 
-El objetivo de este curso es diseñar sistemas digitales utilizando estas nuevas herramientas libres, y transmitir a los asistentes lo accesible crear nuestros propios diseños en la FPGA
+El objetivo de este curso es diseñar sistemas digitales utilizando estas nuevas herramientas libres, y transmitir a los asistentes lo accesible que es ahora crear **nuestros propios diseños en la FPGA**
 
 ## Formador
 * Juan González Gómez (Obijuan)
