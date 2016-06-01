@@ -21,7 +21,8 @@ El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nu
 * Profesor visitante e investigador en el departamento de ingeniería de sistemas y automática de la Universidad   Carlos III de Madrid (2010 - 2012)
 * Profesor ayudante e investigador en departamento de Ingeniería Informática de la Universidad Autónoma de Madrid (2004-2009)
 * 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
-* Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres. 
+* Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres
+* Más de 2 millones de visualizaciones en [mi canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
 
 ## Material
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
