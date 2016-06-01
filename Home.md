@@ -23,22 +23,59 @@ El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nu
 * 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
 * Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres. 
 
+## Material
+
+
 ## Estructura
+
+El curso se divide en 8 bloques de 4h cada uno. En cada bloque se combina teoría y práctica alternadamente. Cada día se imparten 2 bloques, uno de mañana y otro de tarde
 
 ## Contenido
 
 ### Bloque 1A: Introducción (4h)
+* FPGAs
+* FPGAs libres
+* Proyecto Icestorm
+* Herrmientas libres: apio, apio-ide, icestudio, platformio
+* Lenguajes de descripción hardware
+* Verilog
+* Sistemas digitales
+* Circuitos "hola mundo"
+
 ### Bloque 1B: Circuitos combinaciones (4h)
+* Tirando cables
+* Tablas de verdad
+* Puertas lógicas
+* Multiplexores
+* Codificadores y decodificadores
 
 ### Bloque 2A: Circuitos secuenciales (4h)
+* Registros
+* Contadores
+* Memorias
+
 ### Bloque 2B: Sistemas digitales (4h)
+* Instanciación de módulos
+* Generación de sonidos
+* Movimiento de servos
+* Seguidor de líneas
 
 ### Bloque 3A: Comunicaciones (4h)
+* Uarts
+* SPI
+* I2C
+
 ### Bloque 3B: Periféricos (4h)
+* Temporizadores
+* Unidades PWM
+* divisores de frecuencia
 
 ### Bloque 4A: Máquinas de estado (Autómatas) (4h)
-### Bloque 4B: Arquitectura de Microprocesadores (4h)
+* Unidades de control
 
-## Material
+### Bloque 4B: Arquitectura de Microprocesadores (4h)
+* Microbio
+* Simplez
+
 
 
