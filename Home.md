@@ -6,14 +6,14 @@
 * **Título**: Curso de diseño de sistemas digitales con FPGAs libres
 * **Repositorio**: [Curso de Diseño de sistemas digitales con fpgas libres](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres)
 * **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
-* **Lugar**: 
+* **Lugar**: Centro Integrado de Formación Profesional Don Bosco, Carretera San Marcos, s/n, 20100 Rentería, Guipúzcoa
 * **Formador**: [Juan González Gómez](https://github.com/Obijuan)
-* **Duración**: 35h, 20h presenciales + 15h de apoyo
-* **Fechas**:  
-* **Horario**: 
+* **Duración**: 35h en total, dividas en 20h presenciales + 15h de apoyo
+* **Fechas**:  26,27,28 y 29 de Junio de 2017
+* **Horario**: 8:30 - 14h
 
 ## Resumen
-Curso de 32h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
+Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
 
 ## Introducción
 
