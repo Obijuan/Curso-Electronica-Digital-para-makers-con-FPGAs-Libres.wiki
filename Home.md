@@ -3,7 +3,7 @@
 ![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/chip-mag-glass.png)
 
 ## Resumen
-
+Curso de 32h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
 
 ## Introducción
 
