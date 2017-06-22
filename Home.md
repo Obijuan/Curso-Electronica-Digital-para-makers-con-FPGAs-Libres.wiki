@@ -17,18 +17,19 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Sobre el formador
 
-[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/613px-Juan_gonzalez-16.png|width=400px]]
+[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/obijuan-o-reilly-open-source-award.jpg|width=400px]]
 
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
 * Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
 * Ingeniero Superior de telecomunicaciones por la Universidad Politécnica de Madrid (2001)
 * Director del deptartamento de innovación y Robótica en BQ (2013 - 2016)
-* Trabajador como Ingeniero de I+D en diferentes empresas (2012-2013)
+* Trabajador como Ingeniero de I+D en diferentes empresas 
 * Profesor visitante e investigador en el departamento de ingeniería de sistemas y automática de la Universidad   Carlos III de Madrid (2010 - 2012)
 * Profesor ayudante e investigador en departamento de Ingeniería Informática de la Universidad Autónoma de Madrid (2004-2009)
 * 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
 * Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres
-* Más de 2 millones de visualizaciones en [mi canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
+* Ganador del premio [O'Reilly Open Source award 2017](https://www.oreilly.com/ideas/oreilly-open-source-awards-oscon-2017)
+* Más de 2 millones de visualizaciones en su [canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
 
 ## Material
 
