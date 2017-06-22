@@ -5,7 +5,7 @@
 ## Ficha
 * **Título**: Curso de diseño de sistemas digitales con FPGAs libres
 * **Repositorio**: [Curso de Diseño de sistemas digitales con fpgas libres](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres)
-* **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://www.donbosco.hezkuntza.net)
+* **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
 * **Lugar**: 
 * **Formador**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 35h, 20h presenciales + 15h de apoyo
