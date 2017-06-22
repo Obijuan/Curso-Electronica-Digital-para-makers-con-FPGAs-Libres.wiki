@@ -13,12 +13,9 @@
 * **Horario**: 8:30 - 14h
 
 ## Resumen
-Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
+Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales**  desde cero, usando la herramienta libre **Icestudio** y sintetizando los circuitos en la placa **Icezum Alhambra**, que lleva una **FPGA libre**. Se utiliza un enfoque **maker**, haciendo circuitos que integran sensores y actuadores para controlar **robots educativos**
 
-## Introducción
-
-
-## Formador
+## Sobre el formador
 
 [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/613px-Juan_gonzalez-16.png|width=400px]]
 
