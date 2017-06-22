@@ -4,6 +4,13 @@
 
 ## Ficha
 * **Título**: Curso de diseño de sistemas digitales con FPGAs libres
+* **Repositorio**: [Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres)
+* **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://www.donbosco.hezkuntza.net)
+* **Lugar**: 
+* **Formador**: [Juan González Gómez](https://github.com/Obijuan)
+* **Duración**: 35h, 20h presenciales + 15h de apoyo
+* **Fechas**:  
+* **Horario**: 
 
 ## Resumen
 Curso de 32h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
