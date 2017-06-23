@@ -50,8 +50,11 @@ TODO
 ## Contenido
 
 * Capítulo 1: Introducción a las tecnologías digitales
-* Capítulo 2: xxx
-* Capítulo 3: xxx
+* Capítulo 2: Preparando las herramientas
+* Capítulo 3: Bits y Periféricos
+* Transportando bits
+* Manipulando bits
+* Almacenando bits
 
 TODO
 
