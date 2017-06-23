@@ -39,14 +39,13 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 | [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
 | [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/material-cable-usb-microusb.jpg|width=300px]]   | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
 
-
-## Estructura
-
-El curso se divide en 8 bloques de 4h cada uno. En cada bloque se combina teoría y práctica alternadamente. Cada día se imparten 2 bloques, uno de mañana y otro de tarde
-
 ## Contenido
 
+TODO
+
 ## Más información
+
+* [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki)
 
 ## Autor
 
