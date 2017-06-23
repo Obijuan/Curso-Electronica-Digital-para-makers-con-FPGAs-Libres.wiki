@@ -57,5 +57,9 @@ TODO
 
 ## Créditos
 
+Este curso ha sido financiado por el [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
+
+![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/fpdonbosco-logo.png)
+
 ## Agradecimientos
 
