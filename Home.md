@@ -39,9 +39,19 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 | [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
 | [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/material-cable-usb-microusb.jpg|width=300px]]   | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
 
+## Software
+
+* Icestudio
+* Inkscape
+* ScriptCommunicator
+
+TODO
+
 ## Contenido
 
-* Bloque 1: Introducción a las tecnologías digitales
+* Capítulo 1: Introducción a las tecnologías digitales
+* Capítulo 2: xxx
+* Capítulo 3: xxx
 
 TODO
 
