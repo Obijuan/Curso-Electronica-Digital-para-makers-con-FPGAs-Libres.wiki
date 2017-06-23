@@ -61,6 +61,7 @@ TODO
 
 ## Más información
 
+* [FPGAwars](http://fpgawars.github.io/): Explorando el lado libre de las FPGAs
 * [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki)
 
 ## Autor
