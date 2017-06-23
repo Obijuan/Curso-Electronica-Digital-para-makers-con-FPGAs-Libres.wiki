@@ -11,6 +11,7 @@
 * **Duración**: 35h en total, dividas en 20h presenciales + 15h de apoyo
 * **Fechas**:  26,27,28 y 29 de Junio de 2017
 * **Horario**: 8:30 - 14h
+* **Asistentes**: xx
 
 ## Resumen
 Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales**  desde cero, usando la herramienta libre **Icestudio** y sintetizando los circuitos en la placa **Icezum Alhambra**, que lleva una **FPGA libre**. Se utiliza un enfoque **maker**, haciendo circuitos que integran sensores y actuadores para controlar **robots educativos**
@@ -35,7 +36,8 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 | Foto  | Descripción |
 |-------|-------------|
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2) |
+| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
+|    | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
 
 
 ## Estructura
