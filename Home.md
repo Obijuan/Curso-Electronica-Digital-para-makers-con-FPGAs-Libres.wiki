@@ -63,6 +63,7 @@ TODO
 
 * [FPGAwars](http://fpgawars.github.io/): Explorando el lado libre de las FPGAs
 * [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki)
+* [Alhambra Bits](https://alhambrabits.com/)
 
 ## Autor
 
@@ -82,3 +83,5 @@ Este curso ha sido financiado por el [Centro Integrado de Formación Profesional
 * Al **Instituto de Formación Profesional Don Bosco**, por la financiación y organización de este curso. Ahora todo el material está liberado, y disponible para que cualquier otra persona lo pueda utilizar ¡Muchas gracias!
 * A **Juan Carlos Lizarbe**, Director Instituto de Formación Profesional Don Bosco, por proponer este curso y elegirme como formado. ¡Muchas gracias! :-)
 * A **Ander Celaya**, profesor en el CIFP Don Bosco, por la gestión y organización del curso. ¡Muchas gracias! :-)
+
+
