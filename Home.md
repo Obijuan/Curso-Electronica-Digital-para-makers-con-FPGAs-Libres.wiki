@@ -41,6 +41,8 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Contenido
 
+* Bloque 1: Introducción a las tecnologías digitales
+
 TODO
 
 ## Más información
