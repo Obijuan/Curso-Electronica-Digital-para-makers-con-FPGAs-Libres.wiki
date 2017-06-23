@@ -49,6 +49,13 @@ TODO
 
 ## Autor
 
+* [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
+
 ## Licencia
 
+![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/attribution-share-alike-creative-commons-license.png)
+
+## Créditos
+
+## Agradecimientos
 
