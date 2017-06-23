@@ -41,6 +41,8 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Software
 
+En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Patrimonio Tecnológico de la Humanidad**. Además son multiplataforma: Linux/Windows/Mac, para que cada uno pueda elegir el sistema operativo que más le guste
+
 |[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icestudio-logo.png]]    |  [Icestudio](https://github.com/FPGAwars/icestudio) (0.3): Creación de circuitos digitales para FPGAs libres  |
 |------------|---------------|
 | [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=200px]]   | [Inkscape](https://inkscape.org) (0.91): Dibujo 2D vectorial   |
