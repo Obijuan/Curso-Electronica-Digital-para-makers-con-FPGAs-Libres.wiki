@@ -41,7 +41,10 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Software
 
-* Icestudio
+|[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icestudio-logo.png]]    |  Icestudio  |
+|----|----|
+|    |    |
+
 * Inkscape
 * ScriptCommunicator
 
