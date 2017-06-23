@@ -4,11 +4,6 @@ Información temporal
 
 # Diseño de sistemas digitales en Verilog usando FPGAs Libres
 
-![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/chip-mag-glass.png)
-
-## Resumen
-
-Curso de 32h donde se enseña, de una manera **eminentemente práctica**, a diseñar **sistemas digitales** usando el lenguaje de descripción hardware **Verilog**, y sintetizando los diseños en placas con **FPGAs libres**. Se empieza con la creación de **circuitos combinacionales** y se termina sintetizando nuestro propio **microprocesador**
 
 ## Introducción
 
@@ -18,20 +13,6 @@ Aunque se conocen desde hace más de 30 años, no han llegado a ser tan populare
 
 El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nuevas **herramientas libres**, y transmitir a los asistentes lo accesible que es ahora crear **nuestros propios diseños en la FPGA**
 
-## Formador
-
-[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/613px-Juan_gonzalez-16.png|width=400px]]
-
-* [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
-* Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
-* Ingeniero Superior de telecomunicaciones por la Universidad Politécnica de Madrid (2001)
-* Director del deptartamento de innovación y Robótica en BQ (2013 - 2016)
-* Trabajador como Ingeniero de I+D en diferentes empresas (2012-2013)
-* Profesor visitante e investigador en el departamento de ingeniería de sistemas y automática de la Universidad   Carlos III de Madrid (2010 - 2012)
-* Profesor ayudante e investigador en departamento de Ingeniería Informática de la Universidad Autónoma de Madrid (2004-2009)
-* 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
-* Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres
-* Más de 2 millones de visualizaciones en [mi canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
 
 ## Material
 [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/icezum-rev1-1607-img5.png|width=400px]]
