@@ -1,9 +1,5 @@
 Información temporal
 
-# Antigua página principal
-
-# Diseño de sistemas digitales en Verilog usando FPGAs Libres
-
 
 ## Introducción
 
@@ -15,17 +11,12 @@ El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nu
 
 
 ## Material
-* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * Servos
 * Sensores IR
 * Pulsadores
 * Leds
 * Protoboards
 * Cables
-
-## Estructura
-
-El curso se divide en 8 bloques de 4h cada uno. En cada bloque se combina teoría y práctica alternadamente. Cada día se imparten 2 bloques, uno de mañana y otro de tarde
 
 ## Contenido
 
