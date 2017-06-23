@@ -62,4 +62,6 @@ Este curso ha sido financiado por el [Centro Integrado de Formación Profesional
 ![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/fpdonbosco-logo.png)
 
 ## Agradecimientos
-
+* Al **Instituto de Formación Profesional Don Bosco**, por la financiación y organización de este curso. Ahora todo el material está liberado, y disponible para que cualquier otra persona lo pueda utilizar ¡Muchas gracias!
+* A **Juan Carlos Lizarbe**, Director Instituto de Formación Profesional Don Bosco, por proponer este curso y elegirme como formado. ¡Muchas gracias! :-)
+* A **Ander Celaya**, profesor en el CIFP Don Bosco, por la gestión y organización del curso. ¡Muchas gracias! :-)
