@@ -33,6 +33,10 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Material
 
+| Foto  | Descripción |
+|-------|-------------|
+| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=400px]]  |  Tarjeta Icezum Alhambra v1.1 (Lote 2.2) |
+
 
 ## Estructura
 
