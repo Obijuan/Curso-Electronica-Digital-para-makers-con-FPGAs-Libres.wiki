@@ -50,7 +50,7 @@ En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Pat
 
 ## Contenido
 
-* Capítulo 1: Introducción a las tecnologías digitales
+* Capítulo 1: Viaje al interior de las tecnologías digitales
 * Capítulo 2: Preparando las herramientas
 * Capítulo 3: Bits y Periféricos
 * Transportando bits
