@@ -43,7 +43,8 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 |[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icestudio-logo.png]]    |  [Icestudio](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/wiki) (0.3): Creación de circuitos digitales para FPGAs libres  |
 |------------|---------------|
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=250px]]   | [Inkscape](https://inkscape.org) (0.91): Dibujo 2D vectorial   |
+| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=200px]]   | [Inkscape](https://inkscape.org) (0.91): Dibujo 2D vectorial   |
+|     |   ScriptCommunicator |
 
 
 * ScriptCommunicator
