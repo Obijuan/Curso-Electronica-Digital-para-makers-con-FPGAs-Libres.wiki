@@ -15,7 +15,6 @@ El objetivo de este curso es diseñar **sistemas digitales** utilizando estas nu
 
 
 ## Material
-[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/icezum-rev1-1607-img5.png|width=400px]]
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * Servos
 * Sensores IR
