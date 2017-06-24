@@ -1,5 +1,9 @@
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/seccion-01-portada.png)
 
+# Introducción
+
+TODO
+
 # Contenido
 
 1. La era digital: Todo es número
@@ -12,4 +16,5 @@
 # 1. La era digital: Todo es número
 
 TODO
+
 
