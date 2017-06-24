@@ -29,7 +29,7 @@ Otra ventaja es que **los números "no se desgastan"** al transportarlos, y se p
 
 Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantizado matemáticamente que **cualquier señal analógica se puede convertir a números** y posteriormente ser reconstruidas. De esta forma, tenemos garantizado que cualquier señal la podemos inyectar en nuestras redes digitales
 
--Imagen: Los pitagóricos estarían orgullosos!!  
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/1200px-Bronnikov_gimnpifagoreizev.jpg)
 
 Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡[Los pitagóricos](https://es.wikipedia.org/wiki/Pitag%C3%B3ricos) estarían orgullosos!!**  ¡¡Tenían razón!!
 
