@@ -43,6 +43,9 @@ TODO
 
 TODO
 
+# Más información
+TODO
+
 ## Autor
 
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
@@ -50,8 +53,6 @@ TODO
 ## Licencia
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/attribution-share-alike-creative-commons-license.png)
-
-# Más información
 
 # Créditos
 * Imagen de los pitagóricos: De Fyodor Bronnikov, (1827—1902) - http://john-petrov.livejournal.com/939604.html?style=mine#cutid1, Dominio público, https://commons.wikimedia.org/w/index.php?curid=2591309
