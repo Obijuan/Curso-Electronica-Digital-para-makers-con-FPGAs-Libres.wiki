@@ -12,6 +12,7 @@ TODO
 4. Electrónica digital
 5. FPGAs
 6. Herramientas libres
+7. Electrónica digital divertida (circuit scramble)
 
 # 1. La era digital: Todo es número
 
@@ -47,8 +48,7 @@ Los dígitos de un número binario se denominal **bits**. En realidad, un bit, e
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/microchip-numeros-binario.png)
 
-Ya podemos definir lo que es un circuito digital:  **un circuito electrónico que manipula, almacena y transporta bits**
-
+Ya podemos definir lo que es un circuito digital:  **un circuito electrónico que manipula, almacena y transporta bits**. En este curso aprenderemos **electrónica digital**, para hacer circuitos digitales de una manera práctica, y cómo combinando esas tres operaciones básicas podemos realizar circuitos más avanzados
 
 # En el interior de los microchips
 
