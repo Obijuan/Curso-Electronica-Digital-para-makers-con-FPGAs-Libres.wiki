@@ -50,7 +50,7 @@ En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Pat
 
 ## Contenido
 
-* Capítulo 1: Viaje al interior de las tecnologías digitales
+* [Capítulo 1: Viaje al interior de las tecnologías digitales](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/wiki/Cap%C3%ADtulo-1%3A-Viaje-al-interior-de-las-tecnolog%C3%ADas-digitales)
 * Capítulo 2: Preparando las herramientas
 * Capítulo 3: Bits y Periféricos
 * Transportando bits
