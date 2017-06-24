@@ -6,7 +6,7 @@ TODO
 
 # Contenido
 
-1. La era digital: Todo es número
+1. [La era digital: Todo es número](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki/Cap%C3%ADtulo-1:-Viaje-al-interior-de-las-tecnolog%C3%ADas-digitales#1-la-era-digital-todo-es-n%C3%BAmero)
 2. En el interior de los microchips
 3. Niveles
 4. Electrónica digital
