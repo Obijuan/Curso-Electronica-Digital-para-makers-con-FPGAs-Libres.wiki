@@ -86,7 +86,11 @@ Todo el viaje se ha resumido en esta figura :-)
 
 # 3. Niveles de descripción
 
-TODO
+En ciencia y tecnología, para abordar el estudio de los sistemas complejos, se establecen divisiones en **niveles**. Así, es posible entender cada uno de los niveles sin necesidad de conocer los del nivel anterior
+
+Empezaremos nuestra torre desde el nivel en el que lo dejamos en el apartado anterior: el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero partiremos del del átomo por ser más familiar para muchos. 
+
+TODO: Imagen nivel Atomo
 
 # 4. Electrónica Digital
 
