@@ -50,7 +50,7 @@ Los dígitos de un número binario se denominal **bits**. En realidad, un bit, e
 
 Ya podemos definir lo que es un circuito digital:  **un circuito electrónico que manipula, almacena y transporta bits**. En este curso aprenderemos **electrónica digital**, para hacer circuitos digitales de una manera práctica, y cómo combinando esas tres operaciones básicas podemos realizar circuitos más avanzados
 
-# En el interior de los microchips
+# 2. En el interior de los microchips
 
 -Microchips: Gran invento del siglo XX
 -Interior chips: ctos digitales. Electrónica digital
