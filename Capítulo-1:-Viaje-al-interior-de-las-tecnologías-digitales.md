@@ -52,6 +52,10 @@ Ya podemos definir lo que es un circuito digital:  **un circuito electrónico qu
 
 # 2. En el interior de los microchips
 
+Si abrimos cualquier producto electrónico, nos encontraremos con que en su interior tiene uno o varios circuitos electrónicos. Son una serie de componentes y conectores soldados sobre una placa de circuito impreso (PCB) que típicamente es verde
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/producto-cto-electronico.png)
+
 -Microchips: Gran invento del siglo XX
 -Interior chips: ctos digitales. Electrónica digital
 - Placas -> Chips
