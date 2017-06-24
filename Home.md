@@ -1,10 +1,10 @@
 # Electrónica digital para *makers*, con FPGAs libres
 
-![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/01-portada.png)
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/01-portada.png)
 
 ## Ficha
 * **Título**: Curso de Electrónica digital para *makers*, con FPGAs libres
-* **Repositorio**: [Curso de Diseño de sistemas digitales con fpgas libres](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres)
+* **Repositorio**: [Curso de Diseño de sistemas digitales con fpgas libres](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres)
 * **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
 * **Lugar**: Centro Integrado de Formación Profesional Don Bosco, Carretera San Marcos, s/n, 20100 Rentería, Guipúzcoa
 * **Formador**: [Juan González Gómez](https://github.com/Obijuan)
