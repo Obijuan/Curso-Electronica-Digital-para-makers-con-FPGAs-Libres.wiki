@@ -33,7 +33,7 @@ Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantiz
 
 Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡[Los pitagóricos](https://es.wikipedia.org/wiki/Pitag%C3%B3ricos) estarían orgullosos!!**  ¡¡Tenían razón!!
 
-Los **circuitos electrónicos digitales** son aquellos que **manipulan**, **almacenan** y **transportan números**. Están integrados dentro de los microchips. Normalmente se construyen mediante la unión de varios de estos microchips
+Los **circuitos electrónicos digitales** son aquellos que **manipulan**, **almacenan** y **transportan números**. Están integrados dentro de los microchips. Normalmente se construyen mediante la unión de varios de estos microchips.  El esquema de su funcionamiento es muy simple: al circuito llegan números por su **entrada**. Dentro del circuito, estos números se manipulan, almacenan y transportar y se obtienen como resultado otros números que se sacan por la **salida**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/microchip-numeros.png)
 
