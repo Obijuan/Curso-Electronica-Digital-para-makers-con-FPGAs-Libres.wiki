@@ -68,6 +68,10 @@ En el centro está el **dado**, que es realmente donde está el circuito electr�
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/dip14-die.png)
 
+
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/die-cmos.png)
+
 - Dado (proyecto 54/74)
 - Transitor
 - Silicio - Átomos
