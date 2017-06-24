@@ -45,10 +45,10 @@ De esta manera, todo son números, y todos los números se pueden representar co
 
 Los dígitos de un número binario se denominal **bits**. En realidad, un bit, es algo que puede estar en dos estados: 0-1, y que puede representar cosas como encendido-apagado, blanco-negro, ying-yang, par-impar, verdadero-falso, todo-nada, culo o codo :-)
 
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/microchip-numeros-binario.png)
 
--Circuitos digitales: Manipulación, transporte y almacenamiento de BITs!!  
+Ya podemos definir lo que es un circuito digital:  **un circuito electrónico que manipula, almacena y transporta bits**
 
-TODO
 
 # En el interior de los microchips
 
