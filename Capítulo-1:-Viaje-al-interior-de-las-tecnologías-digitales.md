@@ -60,6 +60,11 @@ Uno de estos componentes son los [Circuitos integrados](https://es.wikipedia.org
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/8609c17ca8e74e3a9e10695d457a437baed94d4b/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/cto-electronico-microchip.png)
 
+Si abrimos el microchip, veremos que casi todo es **encapsulado**. Está formado por una base de la que salen las **patas**, que están conectadas a la parte interior mediante unas pistas de cobre
+
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/microchip-microchip-interior.png)
+
 -Interior chips: ctos digitales. Electrónica digital
 - Placas -> Chips
 - Todo es encapsulado
