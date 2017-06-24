@@ -8,7 +8,7 @@ TODO
 
 1. [La era digital: Todo es número](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki/Cap%C3%ADtulo-1:-Viaje-al-interior-de-las-tecnolog%C3%ADas-digitales#1-la-era-digital-todo-es-n%C3%BAmero)
 2. En el interior de los microchips
-3. Niveles
+3. Niveles de descripción
 4. Electrónica digital
 5. FPGAs
 6. Herramientas libres
@@ -76,7 +76,12 @@ La parte principal del transistor la forman los dos **tipos de semiconductores**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/cmos-silice-structure.png)
 
-- Silicio - Átomos
+Y en el nivel inferior tenemos el **átomo de silicio**, que es el componente base de la electrónica actual
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/silice-structure-atom.png)
+
+# 3. Niveles de descripción
+
 -Interior chips: ctos digitales. Electrónica digital
 
 
