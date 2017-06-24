@@ -56,7 +56,9 @@ Si abrimos cualquier **producto electrónico**, nos encontraremos con que en su 
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/producto-cto-electronico.png)
 
-Uno de estos componentes son los [Circuitos integrados](https://es.wikipedia.org/wiki/Circuito_integrado), también conocidos como **microchips**. Son el gran invento del siglo XX. 
+Uno de estos componentes son los [Circuitos integrados](https://es.wikipedia.org/wiki/Circuito_integrado), también conocidos como **microchips**. Son el gran invento del siglo XX. Están disponibles en diferentes encapsulados y tamaños, y están soldados en el PCB
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/8609c17ca8e74e3a9e10695d457a437baed94d4b/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/cto-electronico-microchip.png)
 
 -Interior chips: ctos digitales. Electrónica digital
 - Placas -> Chips
