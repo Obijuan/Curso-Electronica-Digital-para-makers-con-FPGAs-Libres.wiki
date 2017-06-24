@@ -30,7 +30,7 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 * 25 publicaciones científicas internacionas y 13 nacionales en ámbito de los robots modulares, Robots móviles, algoritmos de locomoción, controladores bio-inspirados, robótica educacional y robots imprimibles (printbots)
 * Más de 100 ponencias en eventos como invitado (nacionales e internacionales), incluyendo conferencias invitadas, congresos, cursos, seminarios y talleres
 * Ganador del premio [O'Reilly Open Source award 2017](https://www.oreilly.com/ideas/oreilly-open-source-awards-oscon-2017)
-* Más de 2 millones de visualizaciones en su [canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
+* Casi 3 millones de visualizaciones en su [canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
 
 ## Material
 
