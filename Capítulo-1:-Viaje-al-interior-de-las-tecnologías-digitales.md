@@ -31,6 +31,6 @@ Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantiz
 
 -Imagen: Los pitagóricos estarían orgullosos!!  
 
-Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡Los pitagóricos estarían orgullosos!!**  ¡¡Tenían razón!!
+Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡[Los pitagóricos](https://es.wikipedia.org/wiki/Pitag%C3%B3ricos) estarían orgullosos!!**  ¡¡Tenían razón!!
 
 TODO
