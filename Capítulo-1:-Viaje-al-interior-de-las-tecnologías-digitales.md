@@ -68,7 +68,7 @@ En el centro está el **dado**, que es realmente donde está el circuito electr�
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/dip14-die.png)
 
-
+El dado está compuesto por **transistores** unidos mediante **pistas de metal**. El tamaño de estos transistores es mucho más pequeño. Actualmente los transistores son de tecnología **CMOS**: están formados por la unión de metal-óxido y semiconductor
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/die-cmos.png)
 
