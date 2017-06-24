@@ -43,10 +43,13 @@ TODO
 
 TODO
 
+## Autor
 
-# Autor
+* [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
 
-# Licencia
+## Licencia
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/attribution-share-alike-creative-commons-license.png)
 
 # Más información
 
