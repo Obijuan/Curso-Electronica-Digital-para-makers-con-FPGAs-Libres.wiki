@@ -72,7 +72,10 @@ El dado está compuesto por **transistores** unidos mediante **pistas de metal**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/die-cmos.png)
 
-- Transitor
+La parte principal del transistor la forman los dos **tipos de semiconductores** (P y N), que se obtienen mediante la adición de impurezas al **cristal de silicio**. Su unión es la que dota al transistor de sus propiedades
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/cmos-silice-structure.png)
+
 - Silicio - Átomos
 -Interior chips: ctos digitales. Electrónica digital
 
