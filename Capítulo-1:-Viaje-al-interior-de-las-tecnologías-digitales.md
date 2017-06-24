@@ -21,6 +21,7 @@ Vivimos en un **mundo digital**: televisión digital, radio digital, circuitos d
 
 **Internet** es una **red digital** de comunicaciones. Que sea digital significa, ya lo has averiguado, que está **especializada en números**. Es una red que trabaja con números. ¡Y sólo con números!. Internet realiza **3 operaciones** básicas con los números: **Transporte, almacenamiento y manipulación**. 
 
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/Internet-numeros.png)
 
 TODO
 
