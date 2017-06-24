@@ -37,7 +37,15 @@ Los **circuitos electrónicos digitales** son aquellos que **manipulan**, **alma
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/microchip-numeros.png)
 
--Todo número se puede expresar en binario: 0 y 1  
+Los números estamos acostumbrados a representarlos en el **sistema decimal**, donde usamos los 10 dígitos: 0,1,3,4,5,6,7,8 y 9. Sin embargo, cualquier número se puede **representar en binario**, usando sólo 2 dígitos: 0 y 1
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/numeros-decimal-binario.png)
+
+De esta manera, todo son números, y todos los números se pueden representar como 0's y 1's, por tanto, todo se puede representar al final en binario. **¡¡Todo son 0's y 1's!!**
+
+Los dígitos de un número binario se denominal **bits**. En realidad, un bit, es algo que puede estar en dos estados: 0-1, y que puede representar cosas como encendido-apagado, blanco-negro, ying-yang, par-impar, verdadero-falso, todo-nada, culo o codo :-)
+
+
 -Circuitos digitales: Manipulación, transporte y almacenamiento de BITs!!  
 
 TODO
