@@ -36,8 +36,8 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 | Foto  | Descripción |
 |-------|-------------|
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/material-cable-usb-microusb.jpg|width=300px]]   | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/material-cable-usb-microusb.jpg|width=300px]]   | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
 
 ## Software
 
@@ -45,12 +45,12 @@ En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Pat
 
 |[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icestudio-logo.png]]    |  [Icestudio](https://github.com/FPGAwars/icestudio) (0.3): Creación de circuitos digitales para FPGAs libres  |
 |------------|---------------|
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=200px]]   | [Inkscape](https://inkscape.org) (0.91): **Dibujo 2D vectorial**. Lo usaremos cada editar o crear los iconos de los bloques de Icestudio   |
-| [[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/Scriptcommunicator-terminal.png]]    |   [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal): (4.22). **Terminal de comunicaciones serie** |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=200px]]   | [Inkscape](https://inkscape.org) (0.91): **Dibujo 2D vectorial**. Lo usaremos cada editar o crear los iconos de los bloques de Icestudio   |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/Scriptcommunicator-terminal.png]]    |   [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal): (4.22). **Terminal de comunicaciones serie** |
 
 ## Contenido
 
-* [Capítulo 1: Viaje al interior de las tecnologías digitales](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/wiki/Cap%C3%ADtulo-1%3A-Viaje-al-interior-de-las-tecnolog%C3%ADas-digitales)
+* [Capítulo 1: Viaje al interior de las tecnologías digitales](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/wiki/Cap%C3%ADtulo-1%3A-Viaje-al-interior-de-las-tecnolog%C3%ADas-digitales)
 * Capítulo 2: Preparando las herramientas
 * Capítulo 3: Bits y Periféricos
 * Transportando bits
@@ -71,13 +71,13 @@ TODO
 
 ## Licencia
 
-![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/attribution-share-alike-creative-commons-license.png)
 
 ## Créditos
 
 Este curso ha sido financiado por el [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
 
-![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/fpdonbosco-logo.png)
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/fpdonbosco-logo.png)
 
 ## Agradecimientos
 * Al **Instituto de Formación Profesional Don Bosco**, por la financiación y organización de este curso. Ahora todo el material está liberado, y disponible para que cualquier otra persona lo pueda utilizar ¡Muchas gracias!
