@@ -52,7 +52,13 @@ Ya podemos definir lo que es un circuito digital:  **un circuito electrónico qu
 
 # En el interior de los microchips
 
-TODO
+-Microchips: Gran invento del siglo XX
+-Interior chips: ctos digitales. Electrónica digital
+- Placas -> Chips
+- Todo es encapsulado
+- Dado (proyecto 54/74)
+- Transitor
+- Silicio - Átomos
 
 # Más información
 TODO
