@@ -37,7 +37,7 @@ Los **circuitos electrónicos digitales** son aquellos que **manipulan**, **alma
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/microchip-numeros.png)
 
-Los números estamos acostumbrados a representarlos en el **sistema decimal**, donde usamos los 10 dígitos: 0,1,3,4,5,6,7,8 y 9. Sin embargo, cualquier número se puede **representar en binario**, usando sólo 2 dígitos: 0 y 1
+Los números estamos acostumbrados a representarlos en el **sistema decimal**, donde usamos los 10 dígitos: 0,1,3,4,5,6,7,8 y 9. Sin embargo, cualquier número se puede **representar en binario**, usando sólo **2 dígitos: 0 y 1**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/numeros-decimal-binario.png)
 
