@@ -23,8 +23,8 @@ Vivimos en un **mundo digital**: televisión digital, radio digital, circuitos d
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/Internet-numeros.png)
 
--Ventajas redes digitales
--Segundo teorema de Nyquist: muestreo
--Imagen: Los pitagóricos estarían orgullosos!!
+-Ventajas redes digitales  
+-Segundo teorema de Nyquist: muestreo  
+-Imagen: Los pitagóricos estarían orgullosos!!  
 
 TODO
