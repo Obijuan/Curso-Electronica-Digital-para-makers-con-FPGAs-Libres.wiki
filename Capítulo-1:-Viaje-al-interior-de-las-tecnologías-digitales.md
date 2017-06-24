@@ -34,3 +34,7 @@ Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantiz
 Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡[Los pitagóricos](https://es.wikipedia.org/wiki/Pitag%C3%B3ricos) estarían orgullosos!!**  ¡¡Tenían razón!!
 
 TODO
+
+
+# Créditos
+* Imagen de los pitagóricos: De Fyodor Bronnikov, (1827—1902) - http://john-petrov.livejournal.com/939604.html?style=mine#cutid1, Dominio público, https://commons.wikimedia.org/w/index.php?curid=2591309
