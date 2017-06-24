@@ -18,7 +18,7 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 ## Sobre el formador
 
-[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/obijuan-o-reilly-open-source-award.jpg|width=400px]]
+[[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/obijuan-o-reilly-open-source-award.jpg|width=400px]]
 
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
 * Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
