@@ -64,12 +64,10 @@ Si abrimos el microchip, veremos que casi todo es **encapsulado**. Está formado
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/microchip-microchip-interior.png)
 
-En el centro está el **dado**, que es realmente donde está el circuito electrónico. La imagen ampliada del dado, que se muestra en la figura, está sacada del [proyecto 54/74](https://project5474.org/index.php?title=Main_Page)
+En el centro está el **dado**, que es realmente donde está el circuito electrónico. La imagen ampliada del dado, que se muestra en la figura, está sacada del [proyecto 54/74](https://project5474.org/index.php?title=Main_Page). Se puede apreciar que realmente el dado es muchísimo más pequeño que el chip completo, que casi todo es encapsulado
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/dip14-die.png)
 
-
-- Todo es encapsulado
 - Dado (proyecto 54/74)
 - Transitor
 - Silicio - Átomos
