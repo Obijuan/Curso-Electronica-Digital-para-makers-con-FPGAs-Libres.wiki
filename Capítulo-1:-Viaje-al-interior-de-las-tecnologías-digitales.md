@@ -72,7 +72,6 @@ El dado está compuesto por **transistores** unidos mediante **pistas de metal**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/die-cmos.png)
 
-- Dado (proyecto 54/74)
 - Transitor
 - Silicio - Átomos
 -Interior chips: ctos digitales. Electrónica digital
