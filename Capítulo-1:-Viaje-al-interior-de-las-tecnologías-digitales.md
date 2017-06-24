@@ -33,9 +33,9 @@ Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantiz
 
 Actualmente todo es número, y las nuevas señales usadas en el futuro también será todo número :-) **¡¡[Los pitagóricos](https://es.wikipedia.org/wiki/Pitag%C3%B3ricos) estarían orgullosos!!**  ¡¡Tenían razón!!
 
--Circuitos digitales: Manipulacion, transporte y almacenamiento de números
--Todo número se puede expresar en binario: 0 y 1
--Circuitos digitales: Manipulación, transporte y almacenamiento de BITs!!
+-Circuitos digitales: Manipulacion, transporte y almacenamiento de números  
+-Todo número se puede expresar en binario: 0 y 1  
+-Circuitos digitales: Manipulación, transporte y almacenamiento de BITs!!  
 
 TODO
 
