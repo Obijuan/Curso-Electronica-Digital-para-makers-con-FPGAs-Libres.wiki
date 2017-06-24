@@ -89,3 +89,4 @@ En el centro está el **dado**, que es realmente donde está el circuito electr�
 
 # Créditos
 * Imagen de los pitagóricos: De Fyodor Bronnikov, (1827—1902) - http://john-petrov.livejournal.com/939604.html?style=mine#cutid1, Dominio público, https://commons.wikimedia.org/w/index.php?curid=2591309
+* La imagen del dado de silicion está tomada del [Projecto 54/74](https://project5474.org/index.php?title=Main_Page)
