@@ -62,18 +62,22 @@ Uno de estos componentes son los [Circuitos integrados](https://es.wikipedia.org
 
 Si abrimos el microchip, veremos que casi todo es **encapsulado**. Está formado por una base de la que salen las **patas**, que están conectadas a la parte interior mediante unas pistas de cobre
 
-
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/microchip-microchip-interior.png)
 
--Interior chips: ctos digitales. Electrónica digital
-- Placas -> Chips
+En el centro está el **dado**, que es realmente donde está el circuito electrónico. La imagen ampliada del dado, que se muestra en la figura, está sacada del [proyecto 54/74](https://project5474.org/index.php?title=Main_Page)
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/dip14-die.png)
+
+
 - Todo es encapsulado
 - Dado (proyecto 54/74)
 - Transitor
 - Silicio - Átomos
+-Interior chips: ctos digitales. Electrónica digital
+
 
 # Más información
-TODO
+* [Project 54/74](https://project5474.org/index.php?title=Main_Page). Documentacion de la serie de circuitos integrados 54/74, mediante ingeniería inversa
 
 ## Autor
 
