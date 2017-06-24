@@ -23,8 +23,12 @@ Vivimos en un **mundo digital**: televisión digital, radio digital, circuitos d
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-01-todo-es-numero/Internet-numeros.png)
 
--Ventajas redes digitales  
--Segundo teorema de Nyquist: muestreo  
+La principal ventaja de las redes digitales es que pueden trabajar potencialmente con ÇÇcualquier tipo de señalÇÇ. Esto nos garantiza que si en el futuro se usan señales nuevas: olfativas, mentales... también se podrán enviar por internet. El único requisito es que se tienen que **convertir a números**. Y una vez que son números, para la red será igual que el resto de números provenientes de señales ya conocidas: audio, vídeo...
+
+Otra ventaja es que **los números "no se desgastan"** al transportarlos, y se pueden **copiar muy fácilmente**. La copia de un número es exactamente igual al original
+
+Pero es que además, gracias al **segundo teorema de Nyquist**, tenemos garantizado matemáticamente que **cualquier señal analógica se puede convertir a números** y posteriormente ser reconstruidas. De esta forma, tenemos garantizado que cualquier señal la podemos inyectar en nuestras redes digitales
+
 -Imagen: Los pitagóricos estarían orgullosos!!  
 
 TODO
