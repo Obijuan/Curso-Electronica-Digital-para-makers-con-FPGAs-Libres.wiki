@@ -82,8 +82,13 @@ Y en el nivel inferior tenemos el **átomo de silicio**, que es el componente ba
 
 # 3. Niveles de descripción
 
+TODO
+
+# 4. Electrónica Digital
+
 -Interior chips: ctos digitales. Electrónica digital
 
+TODO
 
 # Más información
 * [Project 54/74](https://project5474.org/index.php?title=Main_Page). Documentacion de la serie de circuitos integrados 54/74, mediante ingeniería inversa
