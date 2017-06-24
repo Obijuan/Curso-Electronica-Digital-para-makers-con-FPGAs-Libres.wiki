@@ -1,9 +1,9 @@
-# Diseño de sistemas digitales con FPGAs Libres
+# Electrónica digital para *makers*, con FPGAs libres
 
 ![](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/01-portada.png)
 
 ## Ficha
-* **Título**: Curso de diseño de sistemas digitales con FPGAs libres
+* **Título**: Curso de Electrónica digital para *makers*, con FPGAs libres
 * **Repositorio**: [Curso de Diseño de sistemas digitales con fpgas libres](https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres)
 * **Organiza**: [Centro Integrado de Formación Profesional Don Bosco](http://fpdonbosco.com)
 * **Lugar**: Centro Integrado de Formación Profesional Don Bosco, Carretera San Marcos, s/n, 20100 Rentería, Guipúzcoa
