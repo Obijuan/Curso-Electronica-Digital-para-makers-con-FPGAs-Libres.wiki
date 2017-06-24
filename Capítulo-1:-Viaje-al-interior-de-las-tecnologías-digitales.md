@@ -80,6 +80,10 @@ Y en el nivel inferior tenemos el **átomo de silicio**, que es el componente ba
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/silice-structure-atom.png)
 
+Todo el viaje se ha resumido en esta figura :-)
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/producto-atomo.jpg)
+
 # 3. Niveles de descripción
 
 TODO
