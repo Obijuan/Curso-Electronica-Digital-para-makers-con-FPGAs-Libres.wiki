@@ -130,9 +130,9 @@ La rama de la física que **estudia los sólidos** se llama [Física del estado 
 
 Modificando y combinando diferentes materiales llegamos al nivel de los [semiconductores](https://es.wikipedia.org/wiki/Semiconductor), donde aparecen unas **propiedades eléctricas** muy interesantes, sobre las que se apoya la electrónica moderna
 
-Los **cristales de silicio**, sin ninguna modificación, son **aislantes**: no conducen la electrícidad porque todos sus electrónes están empleados en establecer las uniones con los átomos de silicio colindantes. Sin embargo, si algunos átomos de Silicio se sustituyen por otros, como Fósforo (P) o Boro (B), ocurre que hay exceso de electrones, o un defecto, y hay conducción. A este proceso se le denomina "dopar" al silicio:
+Los **cristales de silicio**, sin ninguna modificación, son **aislantes**: no conducen la electrícidad porque todos sus electrónes están empleados en establecer las uniones con los átomos de silicio colindantes. Sin embargo, si algunos átomos de Silicio se sustituyen por otros, como Fósforo (P) o Boro (B), ocurre que hay **exceso** de electrones, o un **defecto**, y hay conducción. A este proceso se le denomina **dopar** al silicio:
 
-TODO: Foto....
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red-dopado.png)
 
 
 TODO
