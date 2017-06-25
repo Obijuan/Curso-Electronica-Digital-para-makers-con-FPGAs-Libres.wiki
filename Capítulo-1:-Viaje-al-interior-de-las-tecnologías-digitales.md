@@ -143,7 +143,7 @@ Haciendo uniones entre ambos tipos de semiconductores se obtienen los [transitor
 
 Las propiedades eléctricas de las diferentes uniones, y los dispositivos que se pueden construir con las uniones de semiconductores (transistores, diodos...) se estudian en la **rama de la electrónica** denominada **Electrónica de dispositivos**
 
-TODO: Aplicación: ver cmos 3D con FreeCAD
+* **Aplicación práctica**: Abrir con FreeCAD el modelo 3D de la estructura del transistor, donde se pueden ver los diferentes semiconductores y materiales que lo componente. Fichero: [mosfet-si.fcstd](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/src/mosfet-si.fcstd) 
 
 ## Nivel 4: Transistor
 
