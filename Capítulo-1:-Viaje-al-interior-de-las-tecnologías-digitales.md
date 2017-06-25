@@ -112,6 +112,10 @@ Los **átomos de silicio** se unen entre sí, formando un **cristal de silicio**
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red1.png)
 
+El cristal de Silicio está formado por la **repetición espacial de esta celda unitaria de 5 átomos**. Para verlo, construimos el **cubo mínimo que contiene al tetraedro**. Uno de los átomos está en el centro del cubo, y los otros 4 en otros vértices del cubo, como se muestra en la figura
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red2.png)
+
 TODO
 
 # 4. Electrónica Digital
