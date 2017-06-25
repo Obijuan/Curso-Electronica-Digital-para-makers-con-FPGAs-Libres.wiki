@@ -120,6 +120,10 @@ El cristal de Silicio está formado por la **repetición espacial de esta celda 
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red3.png)
 
+La rama de la física que estudia los sólidos se llama [Física del estado sólido](https://es.wikipedia.org/wiki/F%C3%ADsica_del_estado_s%C3%B3lido)
+
+## Nivel 3: Semiconductores
+
 TODO
 
 # 4. Electrónica Digital
