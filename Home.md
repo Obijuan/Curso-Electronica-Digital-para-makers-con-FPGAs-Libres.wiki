@@ -54,7 +54,7 @@ En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Pat
 
 |       |       |
 |-------|-------|
-|       | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES) (0.16). Lo usaremos para ver los  y editar los PCBPrints, y el resto de piezas impresas creadas para trabajar con la tarjeta Icezum Alhambra      |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/freecad-logo.png|width=300px]]      | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES) (0.16). Lo usaremos para ver los  y editar los PCBPrints, y el resto de piezas impresas creadas para trabajar con la tarjeta Icezum Alhambra      |
 |        |         |
 
 TODO: FreeCAD, Kicad
