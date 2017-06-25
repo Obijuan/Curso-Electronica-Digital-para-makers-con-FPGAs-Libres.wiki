@@ -92,7 +92,7 @@ Estos son **los 7 niveles** desde el átomo hasta el software:
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/Niveles-atomo-software.png)
 
-Empezaremos nuestra torre desde el nivel en el que lo dejamos en el apartado anterior: el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. La **física** y la **química** son las rama de la ciencia que se estudian este nivel. En el caso de la electrónica, el átomo que más nos interesa es el de **Silicio** (Si) que es la base de todo
+Empezaremos nuestra torre desde el nivel en el que lo dejamos en el apartado anterior: el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. La **física** y la **química** son las rama de la ciencia que se estudian este nivel. En el caso de la electrónica, el átomo que más nos interesa es el de [Silicio](https://es.wikipedia.org/wiki/Silicio) (Si) que es la base de todo
 
 TODO
 
@@ -104,6 +104,7 @@ TODO
 
 # Más información
 * [Project 54/74](https://project5474.org/index.php?title=Main_Page). Documentacion de la serie de circuitos integrados 54/74, mediante ingeniería inversa
+* [Silicio](https://es.wikipedia.org/wiki/Silicio)
 
 ## Autor
 
