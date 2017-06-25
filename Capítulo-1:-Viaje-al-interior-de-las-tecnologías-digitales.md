@@ -155,7 +155,7 @@ Los transistores se usan muchísimo para hacer amplificadores de señal, electr�
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-04-transistor/Esquema-NAND-5400.png)
 
-TODO: Aplicación: Abrir esquema Kicad de integrado 00
+* **Aplicación práctica**: Bajarse el fichero: [5400.zip](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-04-transistor/5400.zip) que contiene el esquema de las puertas NAND del integrado 5400, del proyecto 54/74. Descomprimirlo y abrirlo con la herramientas Kicad
 
 # 4. Electrónica Digital
 
