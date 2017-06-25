@@ -88,9 +88,13 @@ Todo el viaje se ha resumido en esta figura :-)
 
 En ciencia y tecnología, para abordar el estudio de los sistemas complejos, se establecen divisiones en **niveles**. Así, es posible entender cada uno de los niveles sin necesidad de conocer los del nivel anterior
 
-Empezaremos nuestra torre desde el nivel en el que lo dejamos en el apartado anterior: el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero partiremos del del átomo por ser más familiar para muchos. 
+Estos son **los 7 niveles** desde el átomo hasta el software:
 
-TODO: Imagen nivel Atomo
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/Niveles-atomo-software.png)
+
+Empezaremos nuestra torre desde el nivel en el que lo dejamos en el apartado anterior: el **nivel del átomo**. Habría más niveles por debajo: partículas subatómicas, mecánica cuántica..., pero fijaremos el del átomo como punto de partida. La **física** y la **química** son las rama de la ciencia que se estudian este nivel. En el caso de la electrónica, el átomo que más nos interesa es el de **Silicio** (Si) que es la base de todo
+
+TODO
 
 # 4. Electrónica Digital
 
