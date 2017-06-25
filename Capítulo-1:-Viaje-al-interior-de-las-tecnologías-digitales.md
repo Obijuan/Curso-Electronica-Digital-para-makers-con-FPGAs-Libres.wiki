@@ -108,7 +108,7 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 ## Nivel 2: Materiales. Crital de Silicio
 
-Los átomos de silicio se unen entre sí, formando un cristal de silicio. Cada átomo de silicio está unido a otros cuatro. 
+Los **átomos de silicio** se unen entre sí, formando un **cristal de silicio**. Cada átomo de silicio está unido a otros cuatro, formando un tetraedro. Hay un átomo de Si en el centro, y los 4 restantes en los vértices de este tetraedro. Esta forma está determinada por la propia forma del átomo, que tiene sus cuatro orbitales p dispuestos en forma de tetraedro. En la figura se muestra la unión de 5 átomos de silicio. Cada átomo se ha representado mediante una esfera amarilla, ocultándose los detalles del núcleo y los orbitales
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red1.png)
 
