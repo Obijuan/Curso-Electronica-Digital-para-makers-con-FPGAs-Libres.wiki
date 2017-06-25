@@ -140,7 +140,8 @@ Haciendo uniones entre ambos tipos de semiconductores se obtienen los [transitor
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/mosfet.png)
 
-TODO
+Las propiedades eléctricas de las diferentes uniones, y los dispositivos que se pueden construir con las uniones de semiconductores (transistores, diodos...) se estudian en la **rama de la electrónica** denominada **Electrónica de dispositivos**
+
 
 # 4. Electrónica Digital
 
