@@ -149,7 +149,7 @@ TODO: Aplicación: ver cmos 3D con FreeCAD
 
 Los tres niveles anteriores son **niveles físicos**: están relacionados con la materia que hay en el mundo real. A partir del nivel 4, se parte del transitor para crear circuitos electrónicos mediante el uso de **esquemas**, que son símbolos conectados. Se hace abstracción de cómo están implementados físicamente estos símbolos en la realidad, para centrarse en las propias propiedades del componente.
 
-Foto: Símbolo mosfet
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-04-transistor/Transistores.png)
 
 Los transistores se usan muchísimo para hacer amplificadores de señal, electrónica de potencia, etc. A nosotros nos interesa el uso que se dan para la creación de los **circuitos digitales**. La [Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica) es la rama encargada del diseño de los circuitos integrados. Todos los chips digitales están formados a base de transistores. Con ellos, se construyen las **puertas lógicas**, con las que subimos al siguiente nivel. En esta figura se muestra es esquema de una **puerta NAND** (del integrado 5400):
 
