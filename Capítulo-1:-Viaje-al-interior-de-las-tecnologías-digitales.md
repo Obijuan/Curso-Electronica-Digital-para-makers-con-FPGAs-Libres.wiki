@@ -145,9 +145,9 @@ Las propiedades eléctricas de las diferentes uniones, y los dispositivos que se
 
 ## Nivel 4: Transistor
 
--Nivel de abstracción: esquemas
--Amplificadores, potencia...
--[Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica)
+-Nivel de abstracción: esquemas  
+-Amplificadores, potencia...  
+-[Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica)  
 
 
 # 4. Electrónica Digital
