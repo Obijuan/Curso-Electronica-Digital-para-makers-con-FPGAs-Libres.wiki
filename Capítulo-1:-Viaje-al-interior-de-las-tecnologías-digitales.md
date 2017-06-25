@@ -158,6 +158,22 @@ Los transistores se usan muchísimo para hacer amplificadores de señal, electr�
 
 * **Aplicación práctica**: Bajarse el fichero: [5400.zip](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-04-transistor/5400.zip) que contiene el esquema de las puertas NAND del integrado 5400, del proyecto 54/74. Descomprimirlo y abrirlo con la herramientas Kicad
 
+## Nivel 5: Puertas Lógicas
+
+TODO
+
+## Nivel 6: Microprocesadores
+
+TODO
+
+## Nivel 7: Software
+
+TODO
+
+## Arduino vs Electrónica digital
+
+TODO
+
 # 4. Electrónica Digital
 
 -Interior chips: ctos digitales. Electrónica digital
