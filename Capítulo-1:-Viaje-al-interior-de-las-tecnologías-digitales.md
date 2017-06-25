@@ -145,9 +145,12 @@ Las propiedades eléctricas de las diferentes uniones, y los dispositivos que se
 
 ## Nivel 4: Transistor
 
--Nivel de abstracción: esquemas  
--Amplificadores, potencia...  
--[Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica)  
+Los tres niveles anteriores son **niveles físicos**: están relacionados con la materia que hay en el mundo real. A partir del nivel 4, se parte del transitor para crear circuitos electrónicos mediante el uso de **esquemas**, que son símbolos conectados. Se hace abstracción de cómo están implementados físicamente estos símbolos en la realidad, para centrarse en las propias propiedades del componente.
+
+Foto: Símbolo mosfet
+
+Los transistores se usan muchísimo para hacer amplificadores de señal, electrónica de potencia, etc. A nosotros nos interesa el uso que se dan para la creación de los **circuitos digitales**. La [Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica) es la rama encargada del diseño de los circuitos integrados. Todos los chips digitales están formados a base de transistores
+
 
 
 # 4. Electrónica Digital
