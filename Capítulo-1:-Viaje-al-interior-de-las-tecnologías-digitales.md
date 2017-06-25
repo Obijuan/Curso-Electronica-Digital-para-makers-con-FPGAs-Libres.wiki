@@ -138,6 +138,7 @@ Existen dos tipos de Silicio dopado, el **tipo N**, que tiene exceso de electron
 
 Haciendo uniones entre ambos tipos de semiconductores se obtienen los [transitores](https://es.wikipedia.org/wiki/Transistor), que son unos elementos que nos permite regular la cantidad de corriente que pasa por ellos. Actualmente, los transistores que se encuentran en los microchips son los [MOSFET](https://es.wikipedia.org/wiki/Transistor_de_efecto_de_campo_metal-%C3%B3xido-semiconductor), formados por la unión de **Metal** **Óxido** y **semiconductores**. Su estructura se muestra en la siguiente figura:
 
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/mosfet.png)
 
 TODO
 
