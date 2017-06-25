@@ -116,6 +116,10 @@ El cristal de Silicio está formado por la **repetición espacial de esta celda 
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red2.png)
 
+**Repitiendo** estos cubos en *las tres direcciones** obtenemos la **estructura del crital de Silicio**. Si eliminamos las aristas de los cubos obtendremos cómo quedan los átomos de silicio en el espacio
+
+![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red3.png)
+
 TODO
 
 # 4. Electrónica Digital
