@@ -134,6 +134,10 @@ Los **cristales de silicio**, sin ninguna modificación, son **aislantes**: no c
 
 ![](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-03-niveles/si-red-dopado.png)
 
+Existen dos tipos de Silicio dopado, el **tipo N**, que tiene exceso de electrones, y el **tipo P**, al que le falta (o tiene un exceso de cargas positivas). La unión de ambos tipos de silicion se denomina [unión PN](https://es.wikipedia.org/wiki/Uni%C3%B3n_PN) y es con la que se hacen los diodos. Esta unión sólo deja pasar la corriente en un sentido
+
+Haciendo uniones entre ambos tipos de semiconductores se obtienen los **transitores**, que son unos elementos que nos permite regular la cantidad de corriente que pasa. Actualmente, los transistores que se encuentran en los microchips son los [MOSFET](https://es.wikipedia.org/wiki/Transistor_de_efecto_de_campo_metal-%C3%B3xido-semiconductor), formados por la unión de **Metal** **Óxido** y **semiconductores**. Su estructura se muestra en la siguiente figura:
+
 
 TODO
 
