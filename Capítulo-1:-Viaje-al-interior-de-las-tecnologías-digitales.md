@@ -143,6 +143,12 @@ Haciendo uniones entre ambos tipos de semiconductores se obtienen los [transitor
 
 Las propiedades eléctricas de las diferentes uniones, y los dispositivos que se pueden construir con las uniones de semiconductores (transistores, diodos...) se estudian en la **rama de la electrónica** denominada **Electrónica de dispositivos**
 
+## Nivel 4: Transistor
+
+-Nivel de abstracción: esquemas
+-Amplificadores, potencia...
+-[Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica)
+
 
 # 4. Electrónica Digital
 
