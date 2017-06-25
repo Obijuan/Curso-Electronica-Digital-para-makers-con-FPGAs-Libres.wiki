@@ -149,7 +149,9 @@ Los tres niveles anteriores son **niveles físicos**: están relacionados con la
 
 Foto: Símbolo mosfet
 
-Los transistores se usan muchísimo para hacer amplificadores de señal, electrónica de potencia, etc. A nosotros nos interesa el uso que se dan para la creación de los **circuitos digitales**. La [Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica) es la rama encargada del diseño de los circuitos integrados. Todos los chips digitales están formados a base de transistores
+Los transistores se usan muchísimo para hacer amplificadores de señal, electrónica de potencia, etc. A nosotros nos interesa el uso que se dan para la creación de los **circuitos digitales**. La [Microelectrónica](https://es.wikipedia.org/wiki/Microelectr%C3%B3nica) es la rama encargada del diseño de los circuitos integrados. Todos los chips digitales están formados a base de transistores. Con ellos, se construyen las puertas lógicas, con las que subimos al siguiente nivel. En esta figura se muestra es esquema de una puerta NAND:
+
+Foto: Puerta NAND
 
 
 
