@@ -106,9 +106,7 @@ El núcleo tiene 14 protones y 14 neutrones (lo que le da un peso atómico de 28
 
 * **Aplicación práctica**: Esta representación del átomo de Silicio está modelada con el programa FreeCAD. Descarga su [modelo 3D](https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-01-tecnologia-digital/Seccion-02-interior-microchips/src/si-atom.fcstd) y ábrelo con FreeCAD para entender mejor su estructura 
 
-
-
-
+## Nivel 2: Materiales. Crital de Silicio
 
 
 TODO
