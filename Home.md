@@ -49,14 +49,14 @@ En este curso **sólo se utilizan herramientas libres**, que pertenecen al **Pat
 
 |[[https://github.com/Obijuan/Curso_Dise-o_de_sistemas_digitales_con_fpgas_libres/raw/master/doc/Capitulo-00-Ficha/icestudio-logo.png]]    |  [Icestudio](https://github.com/FPGAwars/icestudio) (0.3): Creación de circuitos digitales para FPGAs libres  |
 |------------|---------------|
-| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png|width=200px]]   | [Inkscape](https://inkscape.org) (0.91): **Dibujo 2D vectorial**. Lo usaremos cada editar o crear los iconos de los bloques de Icestudio   |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/inkscape_logo.png]]   | [Inkscape](https://inkscape.org) (0.91): **Dibujo 2D vectorial**. Lo usaremos cada editar o crear los iconos de los bloques de Icestudio   |
 | [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/Scriptcommunicator-terminal.png]]    |   [ScriptCommunicator](https://github.com/szieke/ScriptCommunicator_serial-terminal): (4.22). **Terminal de comunicaciones serie**. Lo usaremos para comunicarnos con nuestros diseños, para enviar información o recibirla |
 
 ### Programas de apoyo
 
 |       |       |
 |-------|-------|
-| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/freecad-logo.png|width=300px]]      | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES) (0.16). Lo usaremos para ver los  y editar los PCBPrints, y el resto de piezas impresas creadas para trabajar con la tarjeta Icezum Alhambra      |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/freecad-logo.png]]      | **Diseño 3D**: [FreeCAD](http://www.freecadweb.org/?lang=es_ES) (0.16). Lo usaremos para ver los  y editar los PCBPrints, y el resto de piezas impresas creadas para trabajar con la tarjeta Icezum Alhambra      |
 | [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/KiCad-Logo.png|width=300px]]       |  **Kicad**: [KICAD](http://kicad-pcb.org/). Programa de diseño de PCBs, promovido por el CERN (Organización Europea para la Investigación Nuclear). Con él podemos abrir los esquemas de la Icezum Alhambra y todos los del proyecto 54/74    |
 
 ## Contenido
