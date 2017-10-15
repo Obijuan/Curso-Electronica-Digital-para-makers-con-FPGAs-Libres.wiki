@@ -38,7 +38,7 @@ Curso de 35h donde se enseña, de una manera **eminentemente práctica**, a dise
 
 | Foto  | Descripción |
 |-------|-------------|
-| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg|width=300px]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
+| [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/icezum-alhambra-v1.1-lote-1.jpg]]  |  [Tarjeta Icezum Alhambra v1.1](https://github.com/FPGAwars/icezum/wiki) (Lote 2.2). Entrenadora con FPGA libre |
 | [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/material-cable-usb-microusb.jpg|width=300px]]   | Cable USB - microUSB para la conexión de la Icezumm Alhambra al ordenador
 
 ## Software
